@@ -1,8 +1,8 @@
 # THE LAST PROJECTIONIST — Booth 9 Escape
 
-![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)
-![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/hioraeriska/last-projectionist-escape/rank.svg)
-![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/hioraeriska/last-projectionist-escape/reward.svg)
+[![make.fun](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/hioraeriska/last-projectionist-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/hioraeriska/last-projectionist-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
 
 A complete one-room escape game in a single frame. The booth door slammed
 at 23:47; the film is still running, and seat K9 is circled in red.
